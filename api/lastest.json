@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "prev_date": "",
   "types": [
     {
@@ -106,14 +106,14 @@
   ],
   "channels": {
     "male": {
-      "date": "2026-12-15",
-      "prev_date": "2026-12-14",
+      "date": "2026-12-16",
+      "prev_date": "2026-12-15",
       "types": [
         {
           "type": "all",
           "url": "api/lastest/all.json",
           "category_count": 19,
-          "book_count": 552
+          "book_count": 550
         },
         {
           "type": "西方奇幻",
@@ -148,7 +148,7 @@
         {
           "type": "历史古代",
           "url": "api/lastest/%E5%8E%86%E5%8F%B2%E5%8F%A4%E4%BB%A3.json",
-          "book_count": 30
+          "book_count": 28
         },
         {
           "type": "战神赘婿",
@@ -213,8 +213,8 @@
       ]
     },
     "female": {
-      "date": "2026-12-15",
-      "prev_date": "2026-12-14",
+      "date": "2026-12-16",
+      "prev_date": "2026-12-15",
       "types": [
         {
           "type": "all",
