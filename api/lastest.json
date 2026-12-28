@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "prev_date": "",
   "types": [
     {
@@ -106,14 +106,14 @@
   ],
   "channels": {
     "male": {
-      "date": "2026-12-27",
-      "prev_date": "2026-12-26",
+      "date": "2026-12-28",
+      "prev_date": "2026-12-27",
       "types": [
         {
           "type": "all",
           "url": "api/lastest/all.json",
           "category_count": 19,
-          "book_count": 562
+          "book_count": 514
         },
         {
           "type": "西方奇幻",
@@ -153,7 +153,7 @@
         {
           "type": "战神赘婿",
           "url": "api/lastest/%E6%88%98%E7%A5%9E%E8%B5%98%E5%A9%BF.json",
-          "book_count": 22
+          "book_count": 24
         },
         {
           "type": "都市种田",
@@ -163,7 +163,7 @@
         {
           "type": "传统玄幻",
           "url": "api/lastest/%E4%BC%A0%E7%BB%9F%E7%8E%84%E5%B9%BB.json",
-          "book_count": 30
+          "book_count": 10
         },
         {
           "type": "历史脑洞",
@@ -178,7 +178,7 @@
         {
           "type": "都市脑洞",
           "url": "api/lastest/%E9%83%BD%E5%B8%82%E8%84%91%E6%B4%9E.json",
-          "book_count": 30
+          "book_count": 0
         },
         {
           "type": "玄幻脑洞",
@@ -213,14 +213,14 @@
       ]
     },
     "female": {
-      "date": "2026-12-27",
-      "prev_date": "2026-12-26",
+      "date": "2026-12-28",
+      "prev_date": "2026-12-27",
       "types": [
         {
           "type": "all",
           "url": "api/lastest/all.json",
           "category_count": 18,
-          "book_count": 540
+          "book_count": 510
         },
         {
           "type": "古风世情",
@@ -305,7 +305,7 @@
         {
           "type": "豪门总裁",
           "url": "api/lastest/%E8%B1%AA%E9%97%A8%E6%80%BB%E8%A3%81.json",
-          "book_count": 30
+          "book_count": 0
         },
         {
           "type": "民国言情",
